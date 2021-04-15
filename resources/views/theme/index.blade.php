@@ -97,7 +97,7 @@
                             <div class="top-header-meta">
                                 <a href="#" data-toggle="tooltip" data-placement="bottom" title="info@gmail.com"><i
                                         class="fa fa-envelope-o" aria-hidden="true"></i> <span>Email:
-                                        info@sparepartsmanagement.in</span></a>
+                                        info@inventorymanagementsolutions.in</span></a>
                                 <a href="#" data-toggle="tooltip" data-placement="bottom" title="+1 234 122 122"><i
                                         class="fa fa-phone" aria-hidden="true"></i> <span>Call Us: +91
                                         8319773893</span></a>
@@ -143,9 +143,9 @@
                     <nav class="classy-navbar justify-content-between" id="alazeaNav">
 
                         <!-- Nav Brand -->
-                        <a href="index.html" class="nav-brand">
-                            <h3 class="text-white-50 logo-font"><span class="text-white">Spare Parts Management</span> -
-                                <span class="text-success">Mathematical Approach</span></h3>
+                        <a href="{{ url('/') }}" class="nav-brand">
+                            <h3 class="text-white-50 logo-font"><span class="text-white"> INVENTORY MANAGEMENT</span> -
+                                <span class="text-success">AN UNIQUE MATHEMATICAL TECHNIQUE</span></h3>
                             <!--<img src="img/core-img/logo.png" alt="sparepartsmanagement.in">-->
 
                         </a>
@@ -198,6 +198,7 @@
                                     <!--<li><a href="shop.html">Shop</a></li>-->
                                     <!--<li><a href="portfolio.html">Portfolio</a></li>-->
                                     <li><a href="{{ url('/#get-in-touch') }}">Contact</a></li>
+                                    <li><a href="{{ url('/#about_us') }}">About us</a></li>
                                 </ul>
 
                             </div>
@@ -615,8 +616,8 @@
     </section>
     <!-- ##### Service Area End ##### -->
 
-    <!-- ##### Service Area Start ##### -->
-    <section class="our-services-area bg-gray pt-5 mt-50" id="how-its-work">
+    <!-- ##### Vedio Area Start ##### -->
+    {{-- <section class="our-services-area bg-gray pt-5 mt-50" id="how-its-work">
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -637,139 +638,62 @@
 
                             <!-- Content -->
                             <div class="service-content iframe-service-content">
-                                {{-- <iframe width="853" height="480"
+                                <!--iframe width="853" height="480"
                                     src="https://www.youtube.com/embed/K4TOrB7at0Y?playlist=K4TOrB7at0Y&loop=1;rel=0&autoplay=1&controls=0&showinfo=0"
                                     frameborder="0"
                                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen></iframe> --}}
+                                    allowfullscreen></iframe-->
 
                                 <video controls width="853" height="480">
                                     <source src="{{ url('public/spare-parts-management') }}/how-its-work.mp4"
-                                        type="video/mp4">
+    type="video/mp4">
 
-                                    Your browser does not support the video tag.
-                                </video>
-                            </div>
-                        </div>
+    Your browser does not support the video tag.
+    </video>
+    </div>
+    </div>
 
+    </div>
+    </div>
+    </div>
+    </div>
+    </section> --}}
+    <!-- ##### Vedio Area End ##### -->
+
+    <!-- ##### About Area Start ##### -->
+    <section class="about-us-area section-padding-100-0" id="about_us">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-12 col-lg-12">
+                    <!-- Section Heading -->
+                    <div class="section-heading">
+                        <h2>ABOUT US</h2>
+                        {{-- <p>We are leading in the plants service fields.</p> --}}
+                    </div>
+                    <p>Myself U.K.Ganguly Superannuated Deputy Manager / Contract & Materials NTPC Ltd. the power giant
+                        of India, is having around 40 years of association with Materials Departments of different
+                        industries.
+                        During this journey, I experienced the fact, how & what important role material play in industry
+                        & business towards its success.
+                        Area where to pay heed most to ensure better Return On Capital Employed, because in most
+                        industry & business , material alone stands for more than 50 percent of total cash outlay.
+                        Issues like growing trend of Slow-moving, Non-moving, Obsolescence of stock cause what serious
+                        impact on health and return of investment in industry and business.
+                        How same are addressed and constraints to the same.</p>
+
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="border-line"></div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-    <!-- ##### Service Area End ##### -->
-
-    <!-- ##### About Area Start ##### -->
-    <section class="about-us-area">
-
-
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="border-line"></div>
-                </div>
-            </div>
-        </div>
     </section>
     <!-- ##### About Area End ##### -->
 
-    <!-- ##### Testimonial Area Start ##### -->
-    {{--<section class="testimonial-area section-padding-100">--}}
-    {{--    <div class="container">--}}
-    {{--        <div class="row">--}}
-    {{--            <div class="col-12">--}}
-    {{--                <div class="testimonials-slides owl-carousel">--}}
-
-    {{--                    <!-- Single Testimonial Slide -->--}}
-    {{--                    <div class="single-testimonial-slide">--}}
-    {{--                        <div class="row align-items-center">--}}
-    {{--                            <div class="col-12 col-md-6">--}}
-    {{--                                <div class="testimonial-thumb">--}}
-    {{--                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"--}}
-    {{--                                         alt="sparepartsmanagement.in">--}}
-    {{--                                </div>--}}
-    {{--                            </div>--}}
-    {{--                            <div class="col-12 col-md-6">--}}
-    {{--                                <div class="testimonial-content">--}}
-    {{--                                    <!-- Section Heading -->--}}
-    {{--                                    <div class="section-heading">--}}
-    {{--                                        <h2>TESTIMONIAL</h2>--}}
-    {{--                                        <p>Some kind words from clients</p>--}}
-    {{--                                    </div>--}}
-    {{--                                    <p>“Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu--}}
-    {{--                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in--}}
-    {{--                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>--}}
-    {{--                                    <div class="testimonial-author-info">--}}
-    {{--                                        <h6>Mr. Kailash Shaw</h6>--}}
-    {{--                                        <p>Web Developer</p>--}}
-    {{--                                    </div>--}}
-    {{--                                </div>--}}
-    {{--                            </div>--}}
-    {{--                        </div>--}}
-    {{--                    </div>--}}
-
-    {{--                    <!-- Single Testimonial Slide -->--}}
-    {{--                    <div class="single-testimonial-slide">--}}
-    {{--                        <div class="row align-items-center">--}}
-    {{--                            <div class="col-12 col-md-6">--}}
-    {{--                                <div class="testimonial-thumb">--}}
-    {{--                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"--}}
-    {{--                                         alt="sparepartsmanagement.in">--}}
-    {{--                                </div>--}}
-    {{--                            </div>--}}
-    {{--                            <div class="col-12 col-md-6">--}}
-    {{--                                <div class="testimonial-content">--}}
-    {{--                                    <!-- Section Heading -->--}}
-    {{--                                    <div class="section-heading">--}}
-    {{--                                        <h2>TESTIMONIAL</h2>--}}
-    {{--                                        <p>Some kind words from clients</p>--}}
-    {{--                                    </div>--}}
-    {{--                                    <p>“ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu--}}
-    {{--                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in--}}
-    {{--                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>--}}
-    {{--                                    <div class="testimonial-author-info">--}}
-    {{--                                        <h6>Mr. Kailash Shaw</h6>--}}
-    {{--                                        <p>Wev Developer</p>--}}
-    {{--                                    </div>--}}
-    {{--                                </div>--}}
-    {{--                            </div>--}}
-    {{--                        </div>--}}
-    {{--                    </div>--}}
-
-    {{--                    <!-- Single Testimonial Slide -->--}}
-    {{--                    <div class="single-testimonial-slide">--}}
-    {{--                        <div class="row align-items-center">--}}
-    {{--                            <div class="col-12 col-md-6">--}}
-    {{--                                <div class="testimonial-thumb">--}}
-    {{--                                    <img src="{{url('/')}}/spare-parts-management/testimonial-img/1.jpg"--}}
-    {{--                                         alt="sparepartsmanagement.in">--}}
-    {{--                                </div>--}}
-    {{--                            </div>--}}
-    {{--                            <div class="col-12 col-md-6">--}}
-    {{--                                <div class="testimonial-content">--}}
-    {{--                                    <!-- Section Heading -->--}}
-    {{--                                    <div class="section-heading">--}}
-    {{--                                        <h2>TESTIMONIAL</h2>--}}
-    {{--                                        <p>Some kind words from clients</p>--}}
-    {{--                                    </div>--}}
-    {{--                                    <p>“Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu--}}
-    {{--                                        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in--}}
-    {{--                                        culpa qui officia deserunt mollit anim id est laborum. Thank you!”</p>--}}
-    {{--                                    <div class="testimonial-author-info">--}}
-    {{--                                        <h6>Mr. Kailash Shaw</h6>--}}
-    {{--                                        <p>Web Developer</p>--}}
-    {{--                                    </div>--}}
-    {{--                                </div>--}}
-    {{--                            </div>--}}
-    {{--                        </div>--}}
-    {{--                    </div>--}}
-
-    {{--                </div>--}}
-    {{--            </div>--}}
-    {{--        </div>--}}
-    {{--    </div>--}}
-    {{--</section>--}}
-    <!-- ##### Testimonial Area End ##### -->
 
     <!-- ##### Contact Area Start ##### -->
     <section class="contact-area  bg-gray section-padding-100-0" id="get-in-touch">
@@ -839,29 +763,6 @@
                 <div class="row">
 
                     <!-- Single Footer Widget -->
-                    {{--                <div class="col-12 col-sm-6 col-lg-3">--}}
-                    {{--                    <div class="single-footer-widget">--}}
-                    {{--                        <div class="footer-logo mb-30">--}}
-                    {{--                            <a href="#">--}}
-                    {{--                                <!--<img src="img/core-img/logo.png" alt="sparepartsmanagement.in">-->--}}
-
-                    {{--                                <h5 class="text-white-50"><span class="text-white">Spare Parts Management</span> - <span--}}
-                    {{--                                            class="text-success">Mathematical Approach</span></h5>--}}
-
-                    {{--                            </a>--}}
-                    {{--                        </div>--}}
-                    {{--                        <p>Lorem ipsum dolor sit samet, consectetur adipiscing elit. India situs atione mantor</p>--}}
-                    {{--                        <div class="social-info">--}}
-                    {{--                            <a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>--}}
-                    {{--                            <a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a>--}}
-                    {{--                            <a href="#"><i class="fa fa-google-plus" aria-hidden="true"></i></a>--}}
-                    {{--                            <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>--}}
-                    {{--                            <a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a>--}}
-                    {{--                        </div>--}}
-                    {{--                    </div>--}}
-                    {{--                </div>--}}
-
-                    <!-- Single Footer Widget -->
                     <div class="col-12 col-sm-6 col-lg-6">
                         <div class="single-footer-widget">
                             <div class="widget-title">
@@ -892,7 +793,7 @@
                             <div class="contact-information">
                                 <p><span>Address:</span> kolkata west bengal </p>
                                 <p><span>Phone:</span> +91 8319773893</p>
-                                <p><span>Email:</span> info@sparepartsmanagment.in</p>
+                                <p><span>Email:</span> info@inventorymanagementsolutions.in</p>
                                 {{--                            <p><span>Working hours:</span> Mon - Sat: 8 AM to 9 PM</p>--}}
 
                             </div>
@@ -912,7 +813,7 @@
                     <!-- Copywrite Text -->
                     <div class="col-12 col-md-12 text-center">
                         <div class="copywrite-text">
-                            <p> Copyright &copy; 2018 -
+                            <p> Copyright &copy; 2021 -
                                 <script>
                                     document.write( new Date().getFullYear() );
 
@@ -921,21 +822,6 @@
                             </p>
                         </div>
                     </div>
-                    <!-- Footer Nav -->
-                    <!--<div class="col-12 col-md-6">-->
-                    <!--<div class="footer-nav">-->
-                    <!--<nav>-->
-                    <!--<ul>-->
-                    <!--<li><a href="#">Home</a></li>-->
-                    <!--<li><a href="#">About</a></li>-->
-                    <!--<li><a href="#">Service</a></li>-->
-                    <!--<li><a href="#">Portfolio</a></li>-->
-                    <!--<li><a href="#">Blog</a></li>-->
-                    <!--<li><a href="#">Contact</a></li>-->
-                    <!--</ul>-->
-                    <!--</nav>-->
-                    <!--</div>-->
-                    <!--</div>-->
                 </div>
             </div>
         </div>
