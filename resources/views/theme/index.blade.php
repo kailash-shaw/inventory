@@ -17,18 +17,6 @@
     {{--<meta itemprop="image" content="">--}}
     <meta name="msvalidate.01" content="E517BD7935B96D5836FC371AD27CD636" />
 
-    <!-- Facebook Meta Tags -->
-    <!--meta property="og:url" content="http://sparepartsmanagement.in">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="DATA BASED SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUE.">
-    <meta property="og:description" content="In the forgoing chapter, for further control over  spare parts iventory, the need of 'DATA BASED SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUES' is pointed out. - Spare Parts Management | Mathematical approach">
-    <meta property="og:image" content=""-->
-
-    <!-- Twitter Meta Tags -->
-    <!--meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="DATA BASED SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUE.">
-    <meta name="twitter:description" content="In the forgoing chapter, for further control over  spare parts iventory, the need of 'DATA BASED SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUES' is pointed out. - Spare Parts Management | Mathematical approach">
-    <meta name="twitter:image" content=""-->
 
     <meta name="geo.position" CONTENT="22.571905 N;   88.420563 E">
     <meta name="geo.placename" CONTENT="Kolkata">
@@ -39,20 +27,17 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="DATA BASED SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUE." />
-    <meta property="og:description"
-        content="In the forgoing chapter, for further control over  spare parts iventory, the need of 'DATA BASED SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUES' is pointed out. - Spare Parts Management | Mathematical approach" />
-    <meta property="og:url" content="http://sparepartsmanagement.in/mathematical-approach" />
-    <meta property="og:site_name" content="Spare Parts Management" />
+    <meta property="og:description" content="In the forgoing chapter, for further control over spare parts iventory, the need of 'DATA BASED
+        SCIENTIFIC MATHEMATICAL APPROACH / TECHNIQUES' is pointed out. - Spare Parts Management | A Unique Mathemetical
+        Technique" />
+    <meta property="og:url" content="http://https://inventorymanagementsolutions.in/" />
+    <meta property="og:site_name" content="Inventory Management" />
     <meta property="article:section" content="Maintenance" />
     <meta property="article:tag" content="Inventory Maintenance" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Spare Parts Management | Mathematical Approach" />
-    <meta name="twitter:site" content="@sparepartsmanagement" />
-    <meta name="twitter:creator" content="@sparepartsmanagement" />
-    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
 
     <!-- Title -->
-    <title>Home | sparepartsmanagement.in</title>
+    <title>Home | inventorymanagementsolutions</title>
 
     <!-- Favicon -->
     {{--<link rel="icon" href="img/core-img/favicon.ico">--}}
@@ -62,6 +47,8 @@
     <link rel="stylesheet" href="{{url('/')}}/public/theme/css/custom.css">
     <link rel="stylesheet" href="{{url('/')}}/public/theme/css/timeline.css">
     <!--<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">-->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
 
     <style>
         .single-hero-post .hero-slides-content h2 {
@@ -105,29 +92,11 @@
 
                             <!-- Top Header Content -->
                             <div class="top-header-meta d-flex">
-                                <!-- Language Dropdown -->
-                                <!--<div class="language-dropdown">-->
-                                <!--<div class="dropdown">-->
-                                <!--<button class="btn btn-secondary dropdown-toggle mr-30" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Language</button>-->
-                                <!--<div class="dropdown-menu" aria-labelledby="dropdownMenuButton">-->
-                                <!--<a class="dropdown-item" href="#">USA</a>-->
-                                <!--<a class="dropdown-item" href="#">UK</a>-->
-                                <!--<a class="dropdown-item" href="#">Bangla</a>-->
-                                <!--<a class="dropdown-item" href="#">Hindi</a>-->
-                                <!--<a class="dropdown-item" href="#">Spanish</a>-->
-                                <!--<a class="dropdown-item" href="#">Latin</a>-->
-                                <!--</div>-->
-                                <!--</div>-->
-                                <!--</div>-->
-                                <!-- Login -->
                                 <div class="login">
                                     <a href="{{url('login')}}"><i class="fa fa-user" aria-hidden="true"></i>
                                         <span>Login</span></a>
                                 </div>
-                                <!-- Cart -->
-                                <!--<div class="cart">-->
-                                <!--<a href="#"><i class="fa fa-shopping-cart" aria-hidden="true"></i> <span>Cart <span class="cart-quantity">(1)</span></span></a>-->
-                                <!--</div>-->
+
                             </div>
                         </div>
                     </div>
@@ -146,8 +115,6 @@
                         <a href="{{ url('/') }}" class="nav-brand">
                             <h3 class="text-white-50 logo-font"><span class="text-white"> INVENTORY MANAGEMENT</span> -
                                 <span class="text-success">AN UNIQUE MATHEMATICAL TECHNIQUE</span></h3>
-                            <!--<img src="img/core-img/logo.png" alt="sparepartsmanagement.in">-->
-
                         </a>
 
                         <!-- Navbar Toggler -->
@@ -168,35 +135,6 @@
                                 <ul>
                                     <li><a href="{{url('/')}}">Home</a></li>
                                     <li><a href="{{url('/calculation')}}">Calculation</a></li>
-                                    <!--<li><a href="#">Pages</a>-->
-                                    <!--<ul class="dropdown">-->
-                                    <!--<li><a href="index.html">Home</a></li>-->
-                                    <!--<li><a href="about.html">About</a></li>-->
-                                    <!--<li><a href="shop.html">Shop</a>-->
-                                    <!--<ul class="dropdown">-->
-                                    <!--<li><a href="shop.html">Shop</a></li>-->
-                                    <!--<li><a href="shop-details.html">Shop Details</a></li>-->
-                                    <!--<li><a href="cart.html">Shopping Cart</a></li>-->
-                                    <!--<li><a href="checkout.html">Checkout</a></li>-->
-                                    <!--</ul>-->
-                                    <!--</li>-->
-                                    <!--<li><a href="portfolio.html">Portfolio</a>-->
-                                    <!--<ul class="dropdown">-->
-                                    <!--<li><a href="portfolio.html">Portfolio</a></li>-->
-                                    <!--<li><a href="single-portfolio.html">Portfolio Details</a></li>-->
-                                    <!--</ul>-->
-                                    <!--</li>-->
-                                    <!--<li><a href="blog.html">Blog</a>-->
-                                    <!--<ul class="dropdown">-->
-                                    <!--<li><a href="blog.html">Blog</a></li>-->
-                                    <!--<li><a href="single-post.html">Blog Details</a></li>-->
-                                    <!--</ul>-->
-                                    <!--</li>-->
-                                    <!--<li><a href="contact.html">Contact</a></li>-->
-                                    <!--</ul>-->
-                                    <!--</li>-->
-                                    <!--<li><a href="shop.html">Shop</a></li>-->
-                                    <!--<li><a href="portfolio.html">Portfolio</a></li>-->
                                     <li><a href="{{ url('/#get-in-touch') }}">Contact</a></li>
                                     <li><a href="{{ url('/#about_us') }}">About us</a></li>
                                 </ul>
@@ -219,7 +157,7 @@
             <div class="single-hero-post bg-overlay" style="height: 650px;">
                 <!-- Post Image -->
                 <div class="slide-img bg-img"
-                    style="background-image: url('{{url('/')}}/public/theme/img/slider-img/1.jpg'); height: 700px; ">
+                    style="background-image: url('{{url('/')}}/public/theme/img/slider-img/01a.jpg'); height: 700px; ">
                 </div>
                 <div class="container h-100">
                     <div class="row h-100 align-items-center">
@@ -228,11 +166,12 @@
                             <div class="hero-slides-content text-center">
 
 
-                                <h2>" <span class="typewrite" data-period="20"
-                                        data-type='[ "OPTIMISATION OF SPARE PARTS INVENTORYA DATA BASED MATHEMATICAL APPROACH" ]'>
-                                        <span class="wrap"></span>
+                                <h2>
 
-                                    </span> "</h2>
+                                    OPTIMISATION OF INVENTORY. DATA BASED UNIQUE MATHEMATICAL TECHNIQUE TO ENSURE MOST
+                                    RATIONAL RETURN ON CAPITAL EMPLOYED ON INVENTORY / STOCK SPECIALLY WHEN CONSUMPTION
+                                    , MOVEMENT , REQUIREMENT IS UNPREDICTABLE.
+                                </h2>
 
                                 <div class="welcome-btn-group" style="margin-top:120px !important;">
                                     <a href="#section1" class="btn alazea-btn mr-30">GET STARTED</a>
@@ -248,7 +187,7 @@
             <div class="single-hero-post bg-overlay" style="height: 650px;">
                 <!-- Post Image -->
                 <div class="slide-img bg-img"
-                    style="background-image: url('{{url('/')}}/public/theme/img/slider-img/2.jpg'); height: 700px; ">
+                    style="background-image: url('{{url('/')}}/public/theme/img/slider-img/01b.jpg'); height: 700px; ">
                 </div>
                 <div class="container h-100">
                     <div class="row h-100 align-items-center">
@@ -256,12 +195,67 @@
                             <!-- Post Content -->
                             <div class="hero-slides-content text-center">
 
-                                <h2>" <span class="typewrite" data-period="20"
-                                        data-type='[ " OPTIMISATION OF SPARE PARTS INVENTORYA DATA BASED MATHEMATICAL APPROACH " ]'>
-                                        "
-                                        <span class="wrap"></span>
+                                <h2>
+                                    OPTIMISATION OF INVENTORY. DATA BASED UNIQUE MATHEMATICAL TECHNIQUE TO ENSURE MOST
+                                    RATIONAL RETURN ON CAPITAL EMPLOYED ON INVENTORY / STOCK SPECIALLY WHEN CONSUMPTION
+                                    , MOVEMENT , REQUIREMENT IS UNPREDICTABLE.
+                                </h2>
 
-                                    </span></h2>
+                                <div class="welcome-btn-group" style="margin-top:120px !important;">
+                                    <a href="#section1" class="btn alazea-btn mr-30">GET STARTED</a>
+                                    <a href="#get-in-touch" class="btn alazea-btn active">CONTACT US</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Single Hero Post -->
+            <div class="single-hero-post bg-overlay" style="height: 650px;">
+                <!-- Post Image -->
+                <div class="slide-img bg-img"
+                    style="background-image: url('{{url('/')}}/public/theme/img/slider-img/02a.jpg'); height: 700px; ">
+                </div>
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-12">
+                            <!-- Post Content -->
+                            <div class="hero-slides-content text-center">
+
+                                <h2>
+
+                                    OPTIMISATION OF INVENTORY. DATA BASED UNIQUE MATHEMATICAL TECHNIQUE TO ENSURE MOST
+                                    RATIONAL RETURN ON CAPITAL EMPLOYED ON INVENTORY / STOCK SPECIALLY WHEN CONSUMPTION
+                                    , MOVEMENT , REQUIREMENT IS UNPREDICTABLE.
+                                </h2>
+
+                                <div class="welcome-btn-group" style="margin-top:120px !important;">
+                                    <a href="#section1" class="btn alazea-btn mr-30">GET STARTED</a>
+                                    <a href="#get-in-touch" class="btn alazea-btn active">CONTACT US</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Single Hero Post -->
+            <div class="single-hero-post bg-overlay" style="height: 650px;">
+                <!-- Post Image -->
+                <div class="slide-img bg-img"
+                    style="background-image: url('{{url('/')}}/public/theme/img/slider-img/02b.jpg'); height: 700px; ">
+                </div>
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-12">
+                            <!-- Post Content -->
+                            <div class="hero-slides-content text-center">
+
+                                <h2>
+
+                                    OPTIMISATION OF INVENTORY. DATA BASED UNIQUE MATHEMATICAL TECHNIQUE TO ENSURE MOST
+                                    RATIONAL RETURN ON CAPITAL EMPLOYED ON INVENTORY / STOCK SPECIALLY WHEN CONSUMPTION
+                                    , MOVEMENT , REQUIREMENT IS UNPREDICTABLE.
+                                </h2>
 
                                 <div class="welcome-btn-group" style="margin-top:120px !important;">
                                     <a href="#section1" class="btn alazea-btn mr-30">GET STARTED</a>
@@ -617,14 +611,27 @@
     <!-- ##### Service Area End ##### -->
 
     <!-- ##### Vedio Area Start ##### -->
-    {{-- <section class="our-services-area bg-gray pt-5 mt-50" id="how-its-work">
+    <section class="our-services-area bg-gray pt-5 mt-50" id="how-its-work">
         <div class="container">
             <div class="row">
-                <div class="col-12">
+                <div class="col-12 col-lg-12">
                     <!-- Section Heading -->
                     <div class="section-heading text-center">
-                        <h3>How its Work?</h3>
+                        <h3>How we Work?
 
+
+                            <button type="button" value="PLAY" onclick="play()" class="btn btn-primary fa-1x">
+
+                                {{-- <i class="fas fa-bullhorn"></i> --}}
+                                <i class="fa fa-play"></i>
+                                Play</button>
+
+                            <audio id="audio" src=" {{ url('public/spare-parts-management') }}/intro.mp3">
+                            </audio>
+                        </h3>
+                        <p>OPTIMISATION OF INVENTORY. DATA BASED UNIQUE MATHEMATICAL TECHNIQUE TO ENSURE MOST RATIONAL
+                            RETURN ON CAPITAL EMPLOYED ON INVENTORY / STOCK SPECIALLY WHEN CONSUMPTION , MOVEMENT ,
+                            REQUIREMENT IS UNPREDICTABLE.</p>
                     </div>
                 </div>
             </div>
@@ -634,30 +641,68 @@
                     <div class="alazea-service-area mb-100 ml-300">
 
                         <!-- Single Service Area -->
-                        <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="100ms">
+                        {{-- <div class="single-service-area d-flex align-items-center wow fadeInUp" data-wow-delay="100ms"> --}}
 
-                            <!-- Content -->
-                            <div class="service-content iframe-service-content">
-                                <!--iframe width="853" height="480"
-                                    src="https://www.youtube.com/embed/K4TOrB7at0Y?playlist=K4TOrB7at0Y&loop=1;rel=0&autoplay=1&controls=0&showinfo=0"
-                                    frameborder="0"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen></iframe-->
+                        <!-- Content -->
+                        {{-- <div class="service-content iframe-service-content">
 
-                                <video controls width="853" height="480">
+                                 <video controls width="853" height="480">
                                     <source src="{{ url('public/spare-parts-management') }}/how-its-work.mp4"
-    type="video/mp4">
+                        type="video/mp4">
 
-    Your browser does not support the video tag.
-    </video>
-    </div>
-    </div>
+                        Your browser does not support the video tag.
+                        </video>
 
-    </div>
-    </div>
-    </div>
-    </div>
-    </section> --}}
+
+                    </div> --}}
+                    <div class="service-content">
+                        <p>Inventory - Cash in the form of kind - a part and parcel of every industry and
+                            business
+                            operation, play a very important role to-wards smooth functioning and successful
+                            operation of of every industry & business.
+                            Now, what should be the size, volume of the inventory ?</p>
+                    </div>
+                    <p><strong>
+                            What should be the most rational investment in inventory from ROCE point of
+                            view?</strong>
+                    </p>
+                    <p>
+                        Yes, if requirement, source, availability, movement pattern etc. are predictable & steady,
+                        then decision making become easy and rational.
+                        But, when movement of inventory is un-predictable, this decision making become difficult
+                        being influenced by two contra forces.
+                        Going for more inventory means inviting more probabilities and possibilities of slow moving,
+                        non-moving, even obsolete stock leading to locking-up and even loss of working capital.
+                    </p>
+                    <p>
+                        It adversely affect RETURN OF CAPITAL EMPLOYED. <strong>( ROCE )</strong>
+                        Again, going for less inventory / stock, invite more & more possibilities and probabilities
+                        of machine down time and loss of production of the industry in one hand and on the other
+                        hand noncompliance of delivery to customer.
+                    </p>
+                    <p>
+                        It also adversely affect RETURN ON CAPITAL EMPLOYED (ROCE).
+                        To counter these two contra situation "Data Based Flexible Mathematical Technique" taking
+                        into consideration 1. Stock out cost. 2. Cost of inventory. 3. Probability of requirement
+                        in a specified span of time. 4. Rate of interest on borrowed working capital. 5. Inventory
+                        carrying cost excluding interest on borrowed working capital. 6. Some assumptions about
+                        Spacing of Time when requirements occurs. ( Most common practice is equal spacing of time).
+                        7. Reducing all future costs to their present cost applying <strong>PRINCIPLE OF COMPOUND
+                            INTEREST</strong>
+                        for the purpose of comparison.
+                        is designed to derive inventory quantity to be maintained to ensure most Rational ROCE in
+                        no time by way of putting data in soft module which is also able to take care of any change
+                        of any one or more data at any point of time to calculate & show resultant inventory /
+                        stock quantity to be maintained for best possible<strong> Rational RETURN ON CAPITAL EMPLOYED
+                            (ROCE)</strong> .
+                    </p>
+                    {{-- </div> --}}
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
     <!-- ##### Vedio Area End ##### -->
 
     <!-- ##### About Area Start ##### -->
@@ -667,7 +712,7 @@
                 <div class="col-12 col-lg-12">
                     <!-- Section Heading -->
                     <div class="section-heading">
-                        <h2>ABOUT US</h2>
+                        <h2 class="text-center">ABOUT US</h2>
                         {{-- <p>We are leading in the plants service fields.</p> --}}
                     </div>
                     <p>Myself U.K.Ganguly Superannuated Deputy Manager / Contract & Materials NTPC Ltd. the power giant
@@ -813,12 +858,8 @@
                     <!-- Copywrite Text -->
                     <div class="col-12 col-md-12 text-center">
                         <div class="copywrite-text">
-                            <p> Copyright &copy; 2021 -
-                                <script>
-                                    document.write( new Date().getFullYear() );
-
-                                </script>
-                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                            <p>
+                                Copyright &copy; 2021
                             </p>
                         </div>
                     </div>
@@ -841,6 +882,10 @@
     <script src="{{url('/')}}/public/theme/js/active.js"></script>
     <script src="{{url('/')}}/public/theme/js/random-text.js"></script>
     <script>
+        function play() {
+            var audio = document.getElementById( "audio" );
+            audio.play();
+        }
 
     </script>
 </body>
